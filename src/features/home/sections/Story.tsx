@@ -102,8 +102,8 @@ export function How() {
         <Reveal i={2} className="mt-12 overflow-hidden rounded-md">
           <img
             src={writingLogImg}
-            width={1024}
-            height={683}
+            width={1500}
+            height={1000}
             alt={how.photoAlt}
             loading="lazy"
             decoding="async"

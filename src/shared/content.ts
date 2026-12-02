@@ -83,7 +83,7 @@ export const inside = {
 
 export const how = {
   eyebrow: 'How it works',
-  photoAlt: 'A hand writing with a pen in an open notebook resting on someone’s knees.',
+  photoAlt: 'An open lined notebook with a pen across the page, on a dark wooden table.',
   title: 'Small moves, in order.',
   steps: [
     { n: '01', title: 'Drop anchor', body: 'Stop adding. For one week, only log your energy — no fixing yet.' },
