@@ -42,6 +42,7 @@ export const hero = {
 
 export const signs = {
   eyebrow: 'Does this sound familiar?',
+  photoAlt: 'Rain on a window at dusk, with blurred city lights behind the glass.',
   title: 'Tired after sleeping. Behind after working.',
   items: [
     'Sunday evening feels like a deadline.',
@@ -56,6 +57,7 @@ export type PackItem = { title: string; sub: string; format: string };
 
 export const inside = {
   eyebrow: 'What’s inside',
+  photoAlt: 'Hands resting a pen on a closed yellow notebook held on someone’s lap.',
   title: 'One guide to understand. One workbook to decide.',
   guide: {
     name: 'The Guide',
@@ -81,6 +83,7 @@ export const inside = {
 
 export const how = {
   eyebrow: 'How it works',
+  photoAlt: 'A hand writing with a pen in an open notebook resting on someone’s knees.',
   title: 'Small moves, in order.',
   steps: [
     { n: '01', title: 'Drop anchor', body: 'Stop adding. For one week, only log your energy — no fixing yet.' },
@@ -100,6 +103,7 @@ export const how = {
 
 export const isnt = {
   title: 'What this is — and what it isn’t',
+  photoAlt: 'A glass cup of tea on a wooden table in front of an open window.',
   is: {
     title: 'It is',
     items: [

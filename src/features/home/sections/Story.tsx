@@ -1,5 +1,9 @@
 import { motion } from 'motion/react';
 
+import rainWindowImg from '@/assets/photos/rain-window.jpg';
+import teaWindowImg from '@/assets/photos/tea-window.jpg';
+import workbookHandsImg from '@/assets/photos/workbook-hands.jpg';
+import writingLogImg from '@/assets/photos/writing-log.jpg';
 import { author, how, inside, isnt, signs } from '@/shared/content';
 import { AnchorLine, cn, Reveal, Section } from '@/shared/design-system';
 import { revealVariants } from '@/shared/motion/tokens';
@@ -22,6 +26,17 @@ export function Signs() {
           </motion.li>
         ))}
       </ul>
+      <Reveal i={2} className="mt-4 overflow-hidden rounded-md">
+        <img
+          src={rainWindowImg}
+          width={1024}
+          height={683}
+          alt={signs.photoAlt}
+          loading="lazy"
+          decoding="async"
+          className="aspect-[3/2] w-full object-cover md:aspect-[3/1]"
+        />
+      </Reveal>
       <Reveal as="p" i={2} className="mt-6 max-w-[44rem] text-body-m text-ink-muted">
         {signs.note}
       </Reveal>
@@ -46,7 +61,18 @@ export function Inside() {
   );
   return (
     <Section id="inside" eyebrow={inside.eyebrow} title={inside.title}>
-      <div className="mt-10 grid gap-6 md:grid-cols-2">
+      <Reveal i={2} className="mt-10 overflow-hidden rounded-md">
+        <img
+          src={workbookHandsImg}
+          width={1024}
+          height={683}
+          alt={inside.photoAlt}
+          loading="lazy"
+          decoding="async"
+          className="aspect-[3/2] w-full object-cover md:aspect-[5/2] md:object-[50%_45%]"
+        />
+      </Reveal>
+      <div className="mt-6 grid gap-6 md:grid-cols-2">
         {card(inside.guide.name, inside.guide.format, inside.guide.items, true, 2)}
         {card(inside.workbook.name, inside.workbook.format, inside.workbook.items, false, 3)}
       </div>
@@ -73,6 +99,17 @@ export function How() {
             </Reveal>
           ))}
         </ol>
+        <Reveal i={2} className="mt-12 overflow-hidden rounded-md">
+          <img
+            src={writingLogImg}
+            width={1024}
+            height={683}
+            alt={how.photoAlt}
+            loading="lazy"
+            decoding="async"
+            className="aspect-[3/2] w-full object-cover md:aspect-[5/2] md:object-[50%_60%]"
+          />
+        </Reveal>
       </div>
     </Section>
   );
@@ -99,7 +136,18 @@ export function IsIsnt() {
   );
   return (
     <Section id="what-it-is" tone="mist" title={isnt.title}>
-      <div className="mt-8 grid gap-6 md:grid-cols-2">
+      <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-[0.8fr_1fr_1fr]">
+        <Reveal i={1} className="relative overflow-hidden rounded-md md:col-span-2 lg:col-span-1 lg:min-h-[18rem]">
+          <img
+            src={teaWindowImg}
+            width={1050}
+            height={1400}
+            alt={isnt.photoAlt}
+            loading="lazy"
+            decoding="async"
+            className="aspect-[4/3] w-full object-cover object-[50%_60%] md:aspect-[5/2] lg:absolute lg:inset-0 lg:aspect-auto lg:size-full"
+          />
+        </Reveal>
         {col(isnt.is.title, isnt.is.items, true, 2)}
         {col(isnt.not.title, isnt.not.items, false, 3)}
       </div>

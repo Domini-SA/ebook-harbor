@@ -1,5 +1,6 @@
 import { useState } from 'react';
 
+import harborDuskImg from '@/assets/photos/harbor-dusk.jpg';
 import { cta, DISCLAIMER, faq, finalCta, pricing } from '@/shared/content';
 import { AnchorLine, ButtonLink, cn, container, FaqItem, PriceTag, Reveal, Section } from '@/shared/design-system';
 
@@ -37,7 +38,17 @@ export function Faq() {
 
 export function FinalCta() {
   return (
-    <section id="final" aria-labelledby="final-title" className="overflow-hidden bg-deep text-white">
+    <section id="final" aria-labelledby="final-title" className="relative isolate overflow-hidden bg-deep text-white">
+      <img
+        src={harborDuskImg}
+        width={1800}
+        height={1350}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        className="absolute inset-0 -z-10 size-full object-cover object-[50%_40%] opacity-45"
+      />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-deep via-deep/80 to-deep/30" />
       <div className={cn(container, 'py-16 md:py-24')}>
         <Reveal as="h2" id="final-title" className="max-w-[48rem] display text-display-l">
           {finalCta.title}
